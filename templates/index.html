@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Report</title>
+    <style>
+        body { font-family: Arial; text-align: center; }
+        table { border-collapse: collapse; margin: auto; width: 60%; }
+        th, td { border: 1px solid black; padding: 10px; }
+        th { background-color: #4CAF50; color: white; }
+    </style>
+</head>
+<body>
+
+<h2>Smart Attendance System</h2>
+
+<table>
+    <tr>
+        <th>Name</th>
+        <th>Time</th>
+        <th>Date</th>
+    </tr>
+
+    {% for row in records %}
+    <tr>
+        <td>{{ row[0] }}</td>
+        <td>{{ row[1] }}</td>
+        <td>{{ row[2] }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+</body>
+</html>
